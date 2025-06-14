@@ -26,7 +26,7 @@ Training Databases:
 Unseen Test Dataset:
 - MEGC2022-testSet
 
-Baseline: 3D-CNN for Facial Micro-and Macro-expression Spotting on Long Video Sequences using Temporal Oriented Reference Frame. ([paper](https://arxiv.org/abs/2105.06340))
+Baseline: 3D-CNN for Facial Micro-and Macro-expression Spotting on Long Video Sequences using Temporal Oriented Reference Frame. ([paper with pdf](https://arxiv.org/abs/2105.06340))
 
 ## Challenge in 2023
 
@@ -44,7 +44,7 @@ Training Databases:
 Unseen Test Dataset:
 - MEGC2023-testSet
 
-Baseline: Spatio-temporal fusion for macro-and micro-expression spotting in long video sequences. ([paper](https://ieeexplore.ieee.org/document/9320153))
+Baseline: Spatio-temporal fusion for macro-and micro-expression spotting in long video sequences. ([paper](https://ieeexplore.ieee.org/document/9320153)) ([pdf](https://www.researchgate.net/publication/344042373_Spatio-temporal_fusion_for_Macro-and_Micro-expression_Spotting_in_Long_Video_Sequences))
 
 ## Challenge in 2024
 
@@ -62,7 +62,7 @@ Training Databases:
 Unseen Test Dataset:
 - MEGC2023-testSet
 
-Baseline: Spatio-temporal fusion for macro-and micro-expression spotting in long video sequences. ([paper](https://ieeexplore.ieee.org/document/9320153))
+Baseline: Spatio-temporal fusion for macro-and micro-expression spotting in long video sequences. ([paper](https://ieeexplore.ieee.org/document/9320153)) ([pdf](https://www.researchgate.net/publication/344042373_Spatio-temporal_fusion_for_Macro-and_Micro-expression_Spotting_in_Long_Video_Sequences))
 
 ### Spot-then-Recognize (STR) Task
 
@@ -72,7 +72,7 @@ Datasets:
 - CAS(ME)^2
 - SAMM Long Video
 
-Baseline: Spot-then-recognize: A micro-expression analysis network for seamless evaluation of long videos. Signal Processing: Image Communication, Vol. 110, pp. 116875. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0923596522001540)) ([GitHub link](https://github.com/genbing99/MEAN_Spot-then-recognize))
+Baseline: Spot-then-recognize: A micro-expression analysis network for seamless evaluation of long videos. Signal Processing: Image Communication, Vol. 110, pp. 116875. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0923596522001540)) ([pdf](https://github.com/shallowwisdom/megc-notes/blob/main/pdf/spot-then-recognize-task/Spot-then-Recognize%20A%20Micro-Expression%20Analysis%20Network%20for%20Seamless.pdf)) ([GitHub link](https://github.com/genbing99/MEAN_Spot-then-recognize))
 
 ## Challenge in 2025
 
@@ -92,4 +92,4 @@ Training Databases:
 Unseen Dataset for STR:
 - MEGC2025-testSet (same version as MEGC2023 Unseen dataset)
 
-Baseline: Spot-then-recognize: A micro-expression analysis network for seamless evaluation of long videos. Signal Processing: Image Communication, Vol. 110, pp. 116875. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0923596522001540)) ([GitHub link](https://github.com/genbing99/MEAN_Spot-then-recognize))
+Baseline: Spot-then-recognize: A micro-expression analysis network for seamless evaluation of long videos. Signal Processing: Image Communication, Vol. 110, pp. 116875. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0923596522001540)) ([pdf](https://github.com/shallowwisdom/megc-notes/blob/main/pdf/spot-then-recognize-task/Spot-then-Recognize%20A%20Micro-Expression%20Analysis%20Network%20for%20Seamless.pdf)) ([GitHub link](https://github.com/genbing99/MEAN_Spot-then-recognize))
